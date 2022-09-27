@@ -19,6 +19,7 @@
 1. Ensure the runtimes tab shows at least the WebView2 Runtime and the Edge canary install.
 1. Press the reload button on the tab.
 1. Ensure nothing in the list changes.
+1. Click twice on every column header and make sure they sort appropriately.
 
 # Host Apps tab
 1. Start the WebView2 Sample app and reload the tab.
