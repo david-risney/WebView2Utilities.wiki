@@ -22,8 +22,13 @@
 1. Click twice on every column header and make sure they sort appropriately.
 
 # Host Apps tab
-1. Start the WebView2 Sample app and reload the tab.
-1. Ensure it now shows the new sample app instance.
+1. Start the following WebView2 sample apps:
+   * Win32 Sample app
+   * WPF sample app
+   * WinForms sample app
+   * WinUI2 UWP sample app
+   * WinUI3 sample app
+1. Ensure it now shows the new sample app instances.
 1. Start another instance of the WebView2 Sample app and reload the tab.
 1. Ensure it now shows the additional sample app instance.
 1. Close the first WebView2 Sample app instance and reload the tab.
