@@ -24,6 +24,7 @@
 # Host Apps tab
 1. Start the following WebView2 sample apps:
    * Win32 Sample app
+   * A second instance of Win32 Sample app running as admin
    * WPF sample app
    * WinForms sample app
    * WinUI2 UWP sample app
