@@ -1,5 +1,6 @@
 You can have host apps generate a chromium log file that may help diagnose issues:
 
+0. [Install and run WebView2Utilities](https://github.com/david-risney/WebView2Utilities#install--run)
 1. Select the `Overrides` tab.
 2. Press the `Add New` button.
 3. Select the newly added entry in the list.
