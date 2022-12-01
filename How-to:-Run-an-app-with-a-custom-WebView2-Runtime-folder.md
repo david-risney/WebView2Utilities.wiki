@@ -8,3 +8,5 @@ A WebView2 host app chooses its WebView2 Runtime when creating its CoreWebView2E
 6. If you choose `Fixed Version` then in the textbox next to the radio button, enter the full path to the folder containing the WebView2 Runtime you want to use. There's also a dropdown to help you select between WebView2 Runtime paths that the tool has found.
 7. If already running, close your host app.
 8. Restart your host app.
+
+![image](https://user-images.githubusercontent.com/2541336/205143394-69105af0-4341-49bf-a31f-7ea86dbb95a6.png)
