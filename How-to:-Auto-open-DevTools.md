@@ -1,5 +1,6 @@
 Many apps will block the end user from opening DevTools. As a developer you can use WebView2Utilities to auto open DevTools when a WebView2 is created.
 
+0. [Install and run WebView2Utilities](https://github.com/david-risney/WebView2Utilities#install--run)
 1. Select the `Overrides` tab.
 2. Press the `Add New` button.
 3. Select the newly added entry in the list.
