@@ -1,4 +1,4 @@
-Welcome to the webview2-utils wiki!
+Welcome to the WebView2Utilities wiki!
 
 Pages with the prefix 'How to' have instructions for accomplishing various scenarios with WebView2Utilities.
 
