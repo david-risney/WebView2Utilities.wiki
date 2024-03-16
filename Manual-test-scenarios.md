@@ -1,8 +1,8 @@
 # Overrides tab
-1. '*' should be the first entry.
+1. '*' should be the last entry.
 1. Press 'Add New' three times.
 1. Arrow on keyboard up and down over the 3 new entries.
-1. Rename each to 1.exe, 2.exe, and 3.exe, and change runtime to Evergreen, Evergreen Preview, and Fixed Version (select the first entry in the drop down).
+1. Rename each to 1.exe, 2.exe, and 3.exe, and change runtime to Evergreen, Evergreen Preview with reversed search order, and Fixed Version (select the first entry in the drop down).
 1. Arrow on keyboard up and down over the 3 new entries and make sure they retain their modified values.
 1. Press `Launch RegEdit` button. Ensure regedit.exe opens to `Computer\HKEY_CURRENT_USER\Software\Policies\Microsoft\Edge\WebView2`
 1. Make sure the ReleaseChannelPreference key has 2.exe set to 1.
